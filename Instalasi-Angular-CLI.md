@@ -22,7 +22,7 @@ Maka hasilnya sepertidibawah ini :
 
 ![download](https://user-images.githubusercontent.com/62317026/77814585-67994480-706f-11ea-95a3-e30da3ba2512.png)
 
-3. Ketika sudag terdownload, cek versi Angular CLI yang sudah di download dengan perintah _np --version_ pada cmd.
+3. Ketika sudag terdownload, cek versi Angular CLI yang sudah di download dengan perintah _ng --version_ pada cmd.
 
 ![version](https://user-images.githubusercontent.com/62317026/77814607-b6df7500-706f-11ea-9c4c-b0cf41fdff4c.png)
 
