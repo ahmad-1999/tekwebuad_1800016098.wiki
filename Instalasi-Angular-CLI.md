@@ -9,7 +9,7 @@
 
 Maka hasilnya sepertidibawah ini :
 
-![image](https://user-images.githubusercontent.com/62317026/77814406-058c0f80-706e-11ea-8148-8cd8dcabbeda.png)
+![image](https://user-images.githubusercontent.com/62317026/77816753-8c4ae780-7082-11ea-9e8c-ffca86588adc.png)
 
 
 **Buat juga langkah-langkah pengerjaan dan tulis pada halaman WIKI dengan judul halaman: "Instalasi Angular"**
