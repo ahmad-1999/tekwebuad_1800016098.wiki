@@ -39,4 +39,19 @@ Maka hasilnya sepertidibawah ini :
 ![lochal host](https://user-images.githubusercontent.com/62317026/77814976-4fc3bf80-7073-11ea-93cd-a27d22c5087d.png)
 
 
+**Unggah project yang sudah Anda buat ke repositori github yang pekan sebelumnya sudah Anda buat.**
+
+1. Cari lokasi project yang sudah dibuat kemudian klik kanan lalu pilih git bash here apabila sudah instalsi git.
+
+![image](https://user-images.githubusercontent.com/62317026/77837934-db952480-7123-11ea-91d5-09eae619346f.png)
+
+2. Lalu masukan perintah langkah langkah seperti di bawah ini.
+
+![image](https://user-images.githubusercontent.com/62317026/77838117-98d44c00-7125-11ea-9067-7eaa9255154a.png)
+
+![image](https://user-images.githubusercontent.com/62317026/77838121-a558a480-7125-11ea-9a5a-2b9e05ef14f7.png)
+
+3. Ketika sudah lalu lihat pada github dan refresh maka akan muncul seperti ini.
+
+![image](https://user-images.githubusercontent.com/62317026/77838137-d0db8f00-7125-11ea-9c05-4766eb48fdf0.png)
  
