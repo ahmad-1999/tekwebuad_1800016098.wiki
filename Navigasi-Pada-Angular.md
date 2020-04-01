@@ -27,7 +27,9 @@ langkah -langkah
 
 ![image](https://user-images.githubusercontent.com/62317026/78131458-4ce71700-7445-11ea-89c8-2a1cfda2b555.png)
 
-6. Maka hasilnya seperti dibawah ini.
+6. Maka hasilnya seperti dibawah ini, sebelum itu masuk cmd lalu cari posisi file projek kemudian masukkan perintah (ng serve) dan Kemudian open new tab pada browser lalu search localhost:4200 untuk melihat hasil projek yang sudah dibuat.
+
+![image](https://user-images.githubusercontent.com/62317026/78136371-ace1bb80-744d-11ea-82ad-c032934f8568.png)
 
 ![image](https://user-images.githubusercontent.com/62317026/78131621-920b4900-7445-11ea-8a91-1a87f1e139dc.png)
 
