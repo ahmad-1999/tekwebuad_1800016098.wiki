@@ -38,3 +38,13 @@ langkah -langkah
 8. hasil nya Seperti dibawah ini.
 
 ![image](https://user-images.githubusercontent.com/62317026/78132290-af8ce280-7446-11ea-8496-502e1a8726d6.png)
+
+9. Lalukan push yang sudah di modifikasi seperti di bawah ini dengan perintah _git commit -m "modifikasi"_ setelah itu perintah _git push origin master_ seprti dibawah ini. 
+
+![image](https://user-images.githubusercontent.com/62317026/78135305-df8ab480-744b-11ea-9fd1-f73c3b866121.png)
+
+10. Dan hasilnya seperti dibawah ini pada folder src sudah muncul tulisan modifikasi. 
+
+![image](https://user-images.githubusercontent.com/62317026/78135623-62ac0a80-744c-11ea-9140-ae01a0ef4626.png)
+
+
