@@ -23,29 +23,29 @@ langkah -langkah
 
 ![image](https://user-images.githubusercontent.com/62317026/78131185-d518ec80-7444-11ea-8dc4-2ae6673e0b95.png)
 
-5. Pada bagian ini adalah isi dari sebuah link praktikum, edit sesuai keinginan.
+6. Pada bagian ini adalah isi dari sebuah link praktikum, edit sesuai keinginan.
 
 ![image](https://user-images.githubusercontent.com/62317026/78131458-4ce71700-7445-11ea-89c8-2a1cfda2b555.png)
 
-6. Maka hasilnya seperti dibawah ini, sebelum itu masuk cmd lalu cari posisi file projek kemudian masukkan perintah (ng serve) dan Kemudian open new tab pada browser lalu search localhost:4200 untuk melihat hasil projek yang sudah dibuat.
+7. Maka hasilnya seperti dibawah ini, sebelum itu masuk cmd lalu cari posisi file projek kemudian masukkan perintah (ng serve) dan Kemudian open new tab pada browser lalu search localhost:4200 untuk melihat hasil projek yang sudah dibuat.
 
 ![image](https://user-images.githubusercontent.com/62317026/78136371-ace1bb80-744d-11ea-82ad-c032934f8568.png)
 
 ![image](https://user-images.githubusercontent.com/62317026/78131621-920b4900-7445-11ea-8a91-1a87f1e139dc.png)
 
-7. Tambah kan perintah Back pada bagian halaman-utama.html
+8. Tambah kan perintah Back pada bagian halaman-utama.html
 
 ![image](https://user-images.githubusercontent.com/62317026/78132220-8a986f80-7446-11ea-81d5-4f87712f5e86.png)
 
-8. hasil nya Seperti dibawah ini.
+9. hasil nya Seperti dibawah ini.
 
 ![image](https://user-images.githubusercontent.com/62317026/78132290-af8ce280-7446-11ea-8496-502e1a8726d6.png)
 
-9. Lalukan push yang sudah di modifikasi seperti di bawah ini dengan perintah _git commit -m "modifikasi"_ setelah itu perintah _git push origin master_ seprti dibawah ini. 
+10. Lalukan push yang sudah di modifikasi seperti di bawah ini dengan perintah _git commit -m "modifikasi"_ setelah itu perintah _git push origin master_ seprti dibawah ini. 
 
 ![image](https://user-images.githubusercontent.com/62317026/78135305-df8ab480-744b-11ea-9fd1-f73c3b866121.png)
 
-10. Dan hasilnya seperti dibawah ini pada folder src sudah muncul tulisan modifikasi. 
+11. Dan hasilnya seperti dibawah ini pada folder src sudah muncul tulisan modifikasi. 
 
 ![image](https://user-images.githubusercontent.com/62317026/78135623-62ac0a80-744c-11ea-9140-ae01a0ef4626.png)
 
